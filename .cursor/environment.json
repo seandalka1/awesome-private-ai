@@ -1,0 +1,11 @@
+{
+  "baseInstall": "bash /agent/repos/awesome-private-ai/.cursor/base-install.sh",
+  "install": "bash /agent/repos/awesome-private-ai/.cursor/install.sh",
+  "start": "bash /agent/repos/awesome-private-ai/.cursor/start.sh",
+  "ports": [
+    {
+      "name": "odysseus",
+      "port": 7000
+    }
+  ]
+}
